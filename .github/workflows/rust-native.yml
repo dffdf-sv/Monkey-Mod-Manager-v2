@@ -16,6 +16,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
+      - name: Run native unit tests
+        working-directory: native
+        run: cargo test
       - name: Build Windows
         working-directory: native
         run: cargo build --release
