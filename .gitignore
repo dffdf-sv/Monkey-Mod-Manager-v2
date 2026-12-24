@@ -2,4 +2,6 @@ node_modules/
 .env
 dist/
 release/
-build/
+# Generated app icons live here. Keep the Windows uninstall script.
+build/*
+!build/installer.nsh
